@@ -128,6 +128,7 @@ export function ChartMarkers({
   }, [items]);
 
   // Get markers for currently hovered date
+  // @ts-ignore TS6133: computed upstream but not read yet; keeps `tsc -b` green in a default Vite project.
   const _activeMarkers = useMemo(() => {
     if (!tooltipData) {
       return [];
